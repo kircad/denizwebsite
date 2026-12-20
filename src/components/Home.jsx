@@ -46,16 +46,15 @@ export const Home = () => {
             variants={itemVariants}
           >
             I build{' '}
-            <span className="text-cyan-700">AI gateway infrastructure</span>.
+            <span className="text-cyan-700">AI agent infrastructure</span>.
           </motion.h1>
           <motion.p className="text-xl text-gray-600 font-main mb-4" variants={itemVariants}>
-            I&rsquo;m a software engineer at MathWorks, working on the LLM
-            platform behind MATLAB, Simulink, and Polyspace Copilot.
+            I&rsquo;m a software engineer at CoreWeave, building a platform that
+            helps engineers design, deploy, and run complex agent workflows.
           </motion.p>
           <motion.p className="text-base text-gray-600 font-main" variants={itemVariants}>
-            Before MathWorks, I studied computer science and neuroscience at the
-            University of Michigan and spent four years doing computational
-            neuroscience research.
+            Before CoreWeave, I worked on the AI gateway powering MATLAB,
+            Simulink, and Polyspace Copilot at MathWorks.
           </motion.p>
           <motion.div className="flex flex-wrap items-center gap-4 mt-8" variants={itemVariants}>
             <motion.a

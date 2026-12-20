@@ -15,9 +15,9 @@ const robotoSerif = Roboto_Serif({
   display: 'swap',
 });
 
-const title = 'Deniz Kirca — Software Engineer, LLM Infrastructure';
+const title = 'Deniz Kirca - Software Engineer, AI Agent Platform';
 const description =
-  'Software engineer at MathWorks working on the LLM platform behind MATLAB, Simulink, and Polyspace Copilot.';
+  'I’m a software engineer at CoreWeave, building a platform that helps engineers design, deploy, and run complex agent workflows.';
 
 export const metadata = {
   metadataBase: new URL('https://denizkirca.com'),
@@ -46,7 +46,7 @@ const personJsonLd = {
   name: 'Deniz Kirca',
   url: 'https://denizkirca.com',
   jobTitle: 'Software Engineer',
-  worksFor: { '@type': 'Organization', name: 'MathWorks' },
+  worksFor: { '@type': 'Organization', name: 'CoreWeave' },
   sameAs: [
     'https://github.com/kircad',
     'https://www.linkedin.com/in/deniz-kirca-b000b9190/',
